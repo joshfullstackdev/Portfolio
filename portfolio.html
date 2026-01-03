@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshua Jones — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">VANTA</a>
+
+      <a class="btn outline" href="#contact" style="padding:10px 16px;">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero hero-portfolio">
+    <div class="hero-inner container">
+      <h1 class="hero-title">Joshua Jones</h1>
+      <p class="hero-sub">
+        Entry-level Web Developer. Building clean, responsive websites with HTML, CSS, and JavaScript.
+        Currently expanding into modern frameworks and real-world projects.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="btn outline" href="#projects">View Projects</a>
+        <a class="btn outline" href="#skills">Skills</a>
+        <a class="btn outline" href="#contact">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section container" id="about">
+    <h2 class="section-title">About</h2>
+    <p class="muted max">
+      I’m Joshua, a motivated developer building a strong portfolio through real projects.
+      I focus on responsive layouts, clean UI, and learning by shipping.
+      My current goal is to become job-ready by mastering HTML/CSS/JS fundamentals and building multiple polished sites.
+    </p>
+
+    <div class="about-grid">
+      <div class="card">
+        <h3>What I’m focusing on</h3>
+        <ul>
+          <li>Mobile-first responsive layouts</li>
+          <li>Clean design systems (spacing, type, color)</li>
+          <li>JavaScript fundamentals + DOM</li>
+          <li>Projects that look like real businesses</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>What I’m looking for</h3>
+        <ul>
+          <li>Internship / Junior Web Developer roles</li>
+          <li>Freelance website builds</li>
+          <li>Opportunities to learn from a team</li>
+          <li>Projects with strong user experience</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section container" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <p class="muted max">
+      Here are a few projects I’ve built. Each one is designed to be realistic, polished, and mobile-friendly.
+    </p>
+
+    <div class="projects-grid">
+      <article class="project card">
+        <div class="project-top">
+          <div class="project-tag">Featured</div>
+          <h3>VANTA — Luxury Gym Landing</h3>
+          <p class="muted">
+            Responsive landing page inspired by high-end fitness clubs. Includes mobile menu overlay,
+            sections, pricing cards, and forms.
+          </p>
+        </div>
+        <div class="project-actions">
+          <a class="btn fill" href="index.html">Live Demo</a>
+          <a class="btn outline" href="#" title="Add later">Code</a>
+        </div>
+      </article>
+
+      <article class="project card">
+        <div class="project-top">
+          <div class="project-tag">In Progress</div>
+          <h3>Workout Split Planner</h3>
+          <p class="muted">
+            A simple JavaScript planner to organize weekly training (Upper/Lower split), track workouts,
+            and show a schedule view.
+          </p>
+        </div>
+        <div class="project-actions">
+          <a class="btn outline" href="#" title="Add later">Live Demo</a>
+          <a class="btn outline" href="#" title="Add later">Code</a>
+        </div>
+      </article>
+
+      <article class="project card">
+        <div class="project-top">
+          <div class="project-tag">Next</div>
+          <h3>Restaurant / Small Business Site</h3>
+          <p class="muted">
+            A clean website template for a real business: hero, menu/services, reviews, and contact form.
+          </p>
+        </div>
+        <div class="project-actions">
+          <a class="btn outline" href="#" title="Add later">Live Demo</a>
+          <a class="btn outline" href="#" title="Add later">Code</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section container" id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-grid">
+      <div class="card">
+        <h3>Frontend</h3>
+        <div class="chips">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3</span>
+          <span class="chip">Responsive Design</span>
+          <span class="chip">Flexbox</span>
+          <span class="chip">Grid</span>
+          <span class="chip">JavaScript (DOM)</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Tools</h3>
+        <div class="chips">
+          <span class="chip">VS Code</span>
+          <span class="chip">Git (learning)</span>
+          <span class="chip">Chrome DevTools</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Currently Learning</h3>
+        <div class="chips">
+          <span class="chip">Deeper JavaScript</span>
+          <span class="chip">APIs</span>
+          <span class="chip">React (next)</span>
+          <span class="chip">Accessibility</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section container" id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p class="muted max">
+      Want to work together or talk about an opportunity? Send a message below.
+    </p>
+
+    <form class="form" onsubmit="event.preventDefault(); alert('This is a demo form. Hook it up later with email or a backend.');">
+      <div class="field">
+        <label>Your Name</label>
+        <input type="text" required />
+      </div>
+
+      <div class="field">
+        <label>Email</label>
+        <input type="email" required />
+      </div>
+
+      <div class="field">
+        <label>Message</label>
+        <textarea class="textarea" rows="5" required></textarea>
+      </div>
+
+      <button class="btn fill" type="submit">Send Message</button>
+
+      <div class="contact-mini">
+        <a href="#" class="muted">LinkedIn (add later)</a>
+        <span class="dot">•</span>
+        <a href="#" class="muted">GitHub (add later)</a>
+      </div>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand-outline small">VANTA</div>
+      <div class="footer-links">
+        <a href="#top">Back to Top</a>
+        <a href="index.html">VANTA Home</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
